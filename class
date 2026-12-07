@@ -14,3 +14,39 @@ class Laptop:
 
 l1 = Laptop("HP", "Intel i5", "8GB", "512GB SSD")
 l1.display()
+
+
+class Product:
+    def __init__(self, pid, name, quantity, price):
+        self.pid = pid
+        self.name = name
+        self.quantity = quantity
+        self.price = price
+
+    def display(self):
+        print("Product ID:", self.pid)
+        print("Product Name:", self.name)
+        print("Quantity:", self.quantity)
+        print("Price:", self.price)
+
+
+p1 = Product(101, "Laptop", 5, 45000)
+p1.display()
+
+
+class Movie:
+    def __init__(self, name, director, language, year):
+        self.name = name
+        self.director = director
+        self.language = language
+        self.year = year
+
+    def display(self):
+        print("Movie Name:", self.name)
+        print("Director:", self.director)
+        print("Language:", self.language)
+        print("Release Year:", self.year)
+
+
+m1 = Movie("Leo", "Lokesh Kanagaraj", "Tamil", 2023)
+m1.display()
